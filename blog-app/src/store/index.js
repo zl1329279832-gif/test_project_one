@@ -2,10 +2,14 @@ import Vuex from 'vuex'
 import Vue from 'vue'
 import {getToken, setToken, removeToken} from '@/request/token'
 import {login, getUserInfo, logout, register} from '@/api/login'
+import chat from './modules/chat'
 
 Vue.use(Vuex);
 
 export default new Vuex.Store({
+  modules: {
+    chat
+  },
   state: {
     id: '',
     account: '',
