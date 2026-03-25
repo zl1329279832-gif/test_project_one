@@ -51,6 +51,10 @@ const router = new Router({
           component: r => require.ensure([], () => r(require('@/views/MessageBoard')), 'messageboard')
         },
         {
+          path: '/chat',
+          component: r => require.ensure([], () => r(require('@/views/ChatRoom')), 'chatroom')
+        },
+        {
           path: '/view/:id',
           component: r => require.ensure([], () => r(require('@/views/blog/BlogView')), 'blogview')
         },
